@@ -1,0 +1,14 @@
+.SearchBox {
+    text-align: center;
+    padding: 25px 15px; 
+}
+
+.SearchBox form {
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.SearchBox button {
+  height: 56px; 
+}
